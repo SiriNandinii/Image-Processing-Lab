@@ -1,0 +1,19 @@
+# Requirements
+
+## Software
+- MATLAB R2021a or later (recommended)
+
+## Required Toolboxes
+- Image Processing Toolbox
+- Wavelet Toolbox
+
+## Optional Toolboxes
+- Signal Processing Toolbox (for advanced frequency-domain analysis)
+- Computer Vision Toolbox (if extending the project)
+
+## Tested On
+- MATLAB R2024a
+- Windows 11
+
+## Input Files
+Place the required sample images in the current working directory or the `sample_images/` folder before running the scripts.
